@@ -1,0 +1,80 @@
+{
+    "ticker": "VND=X",
+    "metrics_holdout_initial": {
+        "MAE": 125.62796875,
+        "RMSE": 152.95523832890123,
+        "MAPE": 0.004892604352708725
+    },
+    "metrics_holdout_final": {
+        "MAE": 125.62796875,
+        "RMSE": 152.95523832890123,
+        "MAPE": 0.004892604352708725
+    },
+    "agent_evaluation": {
+        "evaluate": "The forecast is unrealistic; a horizontal line for a foreign exchange rate indicates a failure to capture dynamic market behavior.",
+        "diagnose": "The model is severely underfitting. High precision (low MAPE) is misleading here as the model has defaulted to a static output regardless of input volatility.",
+        "contextualize": "USD/VND is experiencing active central bank intervention and fluctuations linked to global Fed policy; a static 7-day forecast fails to reflect these macroeconomic drivers.",
+        "recommend": "retrain",
+        "anomaly_detected": true
+    },
+    "model_adjustments": {
+        "n_estimators": 500,
+        "max_depth": 7,
+        "learning_rate": 0.01,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8
+    },
+    "7_day_forecast": {
+        "point": [
+            25863.66796875,
+            25863.66796875,
+            25863.66796875,
+            25863.66796875,
+            25863.66796875,
+            25863.66796875,
+            25863.66796875
+        ],
+        "80_ci_lower": [
+            25847.75390625,
+            25847.75390625,
+            25847.75390625,
+            25847.75390625,
+            25847.75390625,
+            25847.75390625,
+            25847.75390625
+        ],
+        "80_ci_upper": [
+            26016.275390625,
+            26016.275390625,
+            26016.275390625,
+            26016.275390625,
+            26016.275390625,
+            26016.275390625,
+            26016.275390625
+        ],
+        "95_ci_lower": [
+            25840.02734375,
+            25840.02734375,
+            25840.02734375,
+            25840.02734375,
+            25840.02734375,
+            25840.02734375,
+            25840.02734375
+        ],
+        "95_ci_upper": [
+            26199.16015625,
+            26199.16015625,
+            26199.16015625,
+            26199.16015625,
+            26199.16015625,
+            26199.16015625,
+            26199.16015625
+        ]
+    },
+    "proof_of_search": {
+        "queries_executed": [
+            "VND=X exchange rate current news November 2026"
+        ],
+        "key_findings": "As of late November 2026, the USD/VND exchange rate has been under upward pressure, with the State Bank of Vietnam (SBV) setting a reference rate around 25,687 VND/USD as of Nov 27, 2026. Commercial bank selling rates are hovering around 26,010\u201326,025 VND/USD. The currency pair is influenced by SBV\u2019s managed float policy and global fluctuations in the US dollar index."
+    }
+}
