@@ -1,0 +1,78 @@
+{
+    "ticker": "VND=X",
+    "metrics_holdout_initial": {
+        "MAE": 110.593984375,
+        "RMSE": 138.0453649956544,
+        "MAPE": 0.004306151352958176
+    },
+    "metrics_holdout_final": {
+        "MAE": 122.8603515625,
+        "RMSE": 148.04643436523997,
+        "MAPE": 0.004783506407500546
+    },
+    "agent_evaluation": {
+        "evaluate": "The forecast trajectory is too conservative and significantly lower than current market reality ($26,200+).",
+        "diagnose": "High evidence of underfitting to recent volatility/regime change despite low historical MAPE (potential overfitting).",
+        "contextualize": "USD strength is surging due to global macroeconomic factors (Fed hawkishness, Treasury yields) that the current time-series model is not capturing.",
+        "recommend": "adjusted",
+        "anomaly_detected": true
+    },
+    "model_adjustments": {
+        "n_estimators": 250,
+        "max_depth": 6,
+        "learning_rate": 0.05
+    },
+    "7_day_forecast": {
+        "point": [
+            25850.732421875,
+            25850.732421875,
+            25850.732421875,
+            25850.732421875,
+            25850.779296875,
+            25851.0546875,
+            25850.732421875
+        ],
+        "80_ci_lower": [
+            25839.205078125,
+            25839.224609375,
+            25839.224609375,
+            25839.267578125,
+            25839.3203125,
+            25856.888671875,
+            25848.74609375
+        ],
+        "80_ci_upper": [
+            25967.8671875,
+            25967.8671875,
+            25967.8671875,
+            25967.8671875,
+            25967.8671875,
+            25967.8671875,
+            25967.8671875
+        ],
+        "95_ci_lower": [
+            25834.2421875,
+            25834.2421875,
+            25834.2421875,
+            25834.2421875,
+            25834.2421875,
+            25833.103515625,
+            25834.2421875
+        ],
+        "95_ci_upper": [
+            26166.4375,
+            26166.4375,
+            26166.4375,
+            26166.4375,
+            26166.4375,
+            26166.4375,
+            26166.4375
+        ]
+    },
+    "proof_of_search": {
+        "queries_executed": [
+            "VND=X USD/VND exchange rate trend December 2026 news macroeconomic context"
+        ],
+        "key_findings": "As of Dec 2, 2026, the USD/VND rate is under significant upward pressure. The State Bank of Vietnam raised the central rate to 25,700 VND/USD, and commercial banks like Vietcombank are quoting selling rates around 26,210-26,320 VND/USD due to global USD strength, rising US Treasury yields, and expectations of Fed hawkishness. The model forecast (~25,840-25,940) appears to be underestimating the current market momentum observed at the start of December 2026."
+    }
+}
