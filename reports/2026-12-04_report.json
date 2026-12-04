@@ -1,0 +1,80 @@
+{
+    "ticker": "VND=X",
+    "metrics_holdout_initial": {
+        "MAE": 133.62328125,
+        "RMSE": 163.8481245606983,
+        "MAPE": 0.005189177661953278
+    },
+    "metrics_holdout_final": {
+        "MAE": 133.62328125,
+        "RMSE": 163.8481245606983,
+        "MAPE": 0.005189177661953278
+    },
+    "agent_evaluation": {
+        "evaluate": "The forecast provides a reasonable upward trajectory consistent with recent market data, though it starts slightly below the current spot price of ~26,170.",
+        "diagnose": "High predictive accuracy (MAPE 0.52%) with stable error metrics. No signs of significant overfitting or underfitting.",
+        "contextualize": "Recent USD/VND appreciation to ~26,170 is driven by anticipation of the December 9th Federal Reserve policy meeting, a factor the model's upward trend effectively captures.",
+        "recommend": "trusted",
+        "anomaly_detected": false
+    },
+    "model_adjustments": {
+        "n_estimators": 100,
+        "max_depth": 3,
+        "learning_rate": 0.1,
+        "window_size": 7,
+        "forecast_horizon": 7
+    },
+    "7_day_forecast": {
+        "point": [
+            25857.455078125,
+            25873.0703125,
+            25902.83984375,
+            25891.16015625,
+            25886.134765625,
+            26037.947265625,
+            26178.7109375
+        ],
+        "80_ci_lower": [
+            25844.638671875,
+            25869.1328125,
+            25856.740234375,
+            25858.5546875,
+            25841.431640625,
+            25963.103515625,
+            26155.99609375
+        ],
+        "80_ci_upper": [
+            25992.064453125,
+            26026.8671875,
+            26009.89453125,
+            26003.025390625,
+            25996.287109375,
+            26027.62890625,
+            26308.287109375
+        ],
+        "95_ci_lower": [
+            25825.087890625,
+            25824.875,
+            25841.869140625,
+            25849.80078125,
+            25835.669921875,
+            25881.900390625,
+            25992.224609375
+        ],
+        "95_ci_upper": [
+            26191.76953125,
+            26205.4921875,
+            26200.0546875,
+            26195.90234375,
+            26192.87109375,
+            26191.76953125,
+            26318.392578125
+        ]
+    },
+    "proof_of_search": {
+        "queries_executed": [
+            "current USD to VND exchange rate trend December 2026"
+        ],
+        "key_findings": "As of Dec 3, 2026, the USD/VND exchange rate is approximately 26,170 VND per 1 USD. Recent volatility has been observed, with rates climbing from near 25,860 late November to over 26,100 by early December, driven by USD momentum ahead of the Federal Reserve's December 9th policy meeting."
+    }
+}
