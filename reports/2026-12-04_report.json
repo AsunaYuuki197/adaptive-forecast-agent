@@ -1,19 +1,19 @@
 {
     "ticker": "VND=X",
     "metrics_holdout_initial": {
-        "MAE": 133.62328125,
-        "RMSE": 163.8481245606983,
-        "MAPE": 0.005189177661953278
+        "MAE": 126.434765625,
+        "RMSE": 154.16444107153782,
+        "MAPE": 0.004913665921803733
     },
     "metrics_holdout_final": {
-        "MAE": 133.62328125,
-        "RMSE": 163.8481245606983,
-        "MAPE": 0.005189177661953278
+        "MAE": 126.434765625,
+        "RMSE": 154.16444107153782,
+        "MAPE": 0.004913665921803733
     },
     "agent_evaluation": {
-        "evaluate": "The forecast provides a reasonable upward trajectory consistent with recent market data, though it starts slightly below the current spot price of ~26,170.",
-        "diagnose": "High predictive accuracy (MAPE 0.52%) with stable error metrics. No signs of significant overfitting or underfitting.",
-        "contextualize": "Recent USD/VND appreciation to ~26,170 is driven by anticipation of the December 9th Federal Reserve policy meeting, a factor the model's upward trend effectively captures.",
+        "evaluate": "The forecast trajectory is directionally consistent with the current USD/VND uptrend.",
+        "diagnose": "High predictive accuracy (MAPE 0.49%) with moderate sensitivity to volatility; no significant signs of over/underfitting.",
+        "contextualize": "USD/VND is under upward pressure due to global dollar strength and resilient US data. Commercial bank rates are currently higher than the model's output, suggesting the model is conservative.",
         "recommend": "trusted",
         "anomaly_detected": false
     },
@@ -26,55 +26,55 @@
     },
     "7_day_forecast": {
         "point": [
-            25857.455078125,
-            25873.0703125,
-            25902.83984375,
-            25891.16015625,
-            25886.134765625,
-            26037.947265625,
-            26178.7109375
+            25874.427734375,
+            25889.072265625,
+            25910.3125,
+            25900.65234375,
+            26058.21484375,
+            26107.671875,
+            26023.044921875
         ],
         "80_ci_lower": [
-            25844.638671875,
-            25869.1328125,
-            25856.740234375,
-            25858.5546875,
-            25841.431640625,
-            25963.103515625,
-            26155.99609375
+            25845.181640625,
+            25850.6328125,
+            25859.9140625,
+            25853.771484375,
+            25948.271484375,
+            26084.849609375,
+            26032.404296875
         ],
         "80_ci_upper": [
-            25992.064453125,
-            26026.8671875,
-            26009.89453125,
-            26003.025390625,
-            25996.287109375,
-            26027.62890625,
-            26308.287109375
+            26005.01953125,
+            26024.189453125,
+            25995.287109375,
+            25991.60546875,
+            26034.392578125,
+            26176.439453125,
+            26091.671875
         ],
         "95_ci_lower": [
-            25825.087890625,
-            25824.875,
-            25841.869140625,
-            25849.80078125,
-            25835.669921875,
-            25881.900390625,
-            25992.224609375
+            25798.83984375,
+            25819.123046875,
+            25846.21875,
+            25849.083984375,
+            25875.986328125,
+            25955.14453125,
+            25925.787109375
         ],
         "95_ci_upper": [
-            26191.76953125,
-            26205.4921875,
-            26200.0546875,
-            26195.90234375,
-            26192.87109375,
-            26191.76953125,
-            26318.392578125
+            26202.607421875,
+            26200.310546875,
+            26194.923828125,
+            26192.962890625,
+            26190.08203125,
+            26248.1796875,
+            26226.087890625
         ]
     },
     "proof_of_search": {
         "queries_executed": [
-            "current USD to VND exchange rate trend December 2026"
+            "VND=X exchange rate trend December 2026 macroeconomic news"
         ],
-        "key_findings": "As of Dec 3, 2026, the USD/VND exchange rate is approximately 26,170 VND per 1 USD. Recent volatility has been observed, with rates climbing from near 25,860 late November to over 26,100 by early December, driven by USD momentum ahead of the Federal Reserve's December 9th policy meeting."
+        "key_findings": "As of Dec 4, 2026, the USD/VND exchange rate is under upward pressure. While the State Bank of Vietnam has held the reference rate at 25,700 VND/USD, commercial bank rates (e.g., Vietcombank) have risen to approximately 26,500 VND/USD due to global USD strength, resilient US data, and rising Treasury yields."
     }
 }
