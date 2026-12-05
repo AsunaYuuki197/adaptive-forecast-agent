@@ -1,0 +1,78 @@
+{
+    "ticker": "VND=X",
+    "metrics_holdout_initial": {
+        "MAE": 132.306796875,
+        "RMSE": 157.4141497459891,
+        "MAPE": 0.005136997265531086
+    },
+    "metrics_holdout_final": {
+        "MAE": 134.91813151041666,
+        "RMSE": 159.0912173945094,
+        "MAPE": 0.0052407097894834435
+    },
+    "agent_evaluation": {
+        "evaluate": "Forecast shows a slow upward trend which conflicts with the sudden sharp correction experienced on December 5, 2026.",
+        "diagnose": "High predictive accuracy (MAPE 0.51%) but limited capability in capturing sudden regime shifts or central bank interventions.",
+        "contextualize": "Recent USD/VND volatility driven by state bank intervention and monetary policy adjustments as of Dec 5, 2026.",
+        "recommend": "adjusted",
+        "anomaly_detected": true
+    },
+    "model_adjustments": {
+        "n_estimators": 250,
+        "max_depth": 6,
+        "learning_rate": 0.03
+    },
+    "7_day_forecast": {
+        "point": [
+            25851.7421875,
+            25851.673828125,
+            25853.2109375,
+            25859.8515625,
+            25859.994140625,
+            25856.580078125,
+            25860.73828125
+        ],
+        "80_ci_lower": [
+            25821.4765625,
+            25804.384765625,
+            25799.361328125,
+            25852.88671875,
+            25855.142578125,
+            25854.4609375,
+            25805.16015625
+        ],
+        "80_ci_upper": [
+            26033.037109375,
+            26050.279296875,
+            26028.744140625,
+            26080.140625,
+            26028.744140625,
+            26028.744140625,
+            26040.974609375
+        ],
+        "95_ci_lower": [
+            25789.189453125,
+            25789.189453125,
+            25789.189453125,
+            25789.189453125,
+            25789.189453125,
+            25789.189453125,
+            25789.189453125
+        ],
+        "95_ci_upper": [
+            26221.0546875,
+            26234.93359375,
+            26217.890625,
+            26217.890625,
+            26217.890625,
+            26217.890625,
+            26217.890625
+        ]
+    },
+    "proof_of_search": {
+        "queries_executed": [
+            "VND=X exchange rate trend December 2026 news"
+        ],
+        "key_findings": "The USD/VND exchange rate experienced significant volatility in early December 2026, hitting record highs around December 3rd before sharply reversing on December 5th, with banks lowering USD rates by 220-335 VND. The State Bank of Vietnam is actively managing liquidity and monitoring market conditions to curb volatility."
+    }
+}
