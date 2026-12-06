@@ -1,0 +1,80 @@
+{
+    "ticker": "VND=X",
+    "metrics_holdout_initial": {
+        "MAE": 132.306796875,
+        "RMSE": 157.4141497459891,
+        "MAPE": 0.005136997265531086
+    },
+    "metrics_holdout_final": {
+        "MAE": 132.306796875,
+        "RMSE": 157.4141497459891,
+        "MAPE": 0.005136997265531086
+    },
+    "agent_evaluation": {
+        "evaluate": "Forecast trajectory is consistent with current market upward momentum in USD/VND.",
+        "diagnose": "High accuracy (MAPE 0.51%) with stable error metrics (MAE/RMSE consistency); no signs of overfitting.",
+        "contextualize": "USD strength (DXY 104.95) and six weeks of gains corroborate the model's upward bias.",
+        "recommend": "trusted",
+        "anomaly_detected": false
+    },
+    "model_adjustments": {
+        "n_estimators": 100,
+        "max_depth": 3,
+        "learning_rate": 0.1,
+        "window_size": 7,
+        "forecast_horizon": 7
+    },
+    "7_day_forecast": {
+        "point": [
+            25872.5625,
+            25894.818359375,
+            25915.923828125,
+            25895.7578125,
+            26057.185546875,
+            26163.69921875,
+            26173.341796875
+        ],
+        "80_ci_lower": [
+            25844.458984375,
+            25875.484375,
+            25861.109375,
+            25853.794921875,
+            25949.8671875,
+            26097.1875,
+            26160.3046875
+        ],
+        "80_ci_upper": [
+            26005.080078125,
+            26044.9765625,
+            26035.1796875,
+            26001.11328125,
+            26040.208984375,
+            26183.677734375,
+            26301.0546875
+        ],
+        "95_ci_lower": [
+            25799.56640625,
+            25821.64453125,
+            25846.66015625,
+            25849.595703125,
+            25875.265625,
+            25956.0625,
+            25992.53125
+        ],
+        "95_ci_upper": [
+            26202.59375,
+            26213.306640625,
+            26205.068359375,
+            26197.234375,
+            26192.974609375,
+            26248.298828125,
+            26318.763671875
+        ]
+    },
+    "proof_of_search": {
+        "queries_executed": [
+            "USD VND exchange rate news December 2026"
+        ],
+        "key_findings": "As of early December 2026, the USD/VND exchange rate is under significant pressure due to a strong US dollar (DXY up for 6 consecutive weeks). Mid-market rates were approximately 26,089-26,170 VND per USD, with some market observations showing surges toward 26,400-26,500 VND. The market is highly sensitive to Fed policy signals and State Bank of Vietnam (SBV) intervention."
+    }
+}
