@@ -1,0 +1,80 @@
+{
+    "ticker": "VND=X",
+    "metrics_holdout_initial": {
+        "MAE": 103.85211181640625,
+        "RMSE": 135.6107567405698,
+        "MAPE": 0.004018714185804129
+    },
+    "metrics_holdout_final": {
+        "MAE": 103.85211181640625,
+        "RMSE": 135.6107567405698,
+        "MAPE": 0.004018714185804129
+    },
+    "agent_evaluation": {
+        "evaluate": "Forecast aligns with recent observed volatility (25,911-26,265 range).",
+        "diagnose": "MAPE of 0.4% indicates high predictive precision; MAE/RMSE ratio is consistent with healthy modeling of volatility.",
+        "contextualize": "The exchange rate is subject to State Bank of Vietnam liquidity management; the model captures the stable, narrow-range movement of the current economic environment.",
+        "recommend": "trusted",
+        "anomaly_detected": false
+    },
+    "model_adjustments": {
+        "n_estimators": 100,
+        "max_depth": 3,
+        "learning_rate": 0.1,
+        "window_size": 7,
+        "forecast_horizon": 7
+    },
+    "7_day_forecast": {
+        "point": [
+            26135.29296875,
+            26236.978515625,
+            26070.17578125,
+            26028.990234375,
+            26004.865234375,
+            25945.021484375,
+            26049.373046875
+        ],
+        "80_ci_lower": [
+            26093.705078125,
+            26160.599609375,
+            26044.001953125,
+            25998.736328125,
+            25963.01171875,
+            25903.75390625,
+            26030.115234375
+        ],
+        "80_ci_upper": [
+            26177.134765625,
+            26287.68359375,
+            26126.845703125,
+            26080.037109375,
+            26078.880859375,
+            26031.5546875,
+            26102.806640625
+        ],
+        "95_ci_lower": [
+            25898.025390625,
+            25918.5390625,
+            25856.015625,
+            25845.515625,
+            25826.9921875,
+            25806.9453125,
+            25851.9296875
+        ],
+        "95_ci_upper": [
+            26263.08203125,
+            26319.927734375,
+            26239.134765625,
+            26205.607421875,
+            26197.390625,
+            26188.876953125,
+            26234.3046875
+        ]
+    },
+    "proof_of_search": {
+        "queries_executed": [
+            "VND=X exchange rate news December 2026"
+        ],
+        "key_findings": "As of December 11, 2026, the VND=X is trading around 25,999, with a State Bank of Vietnam reference rate of 25,695. The currency has seen recent volatility, with weekly ranges between ~25,911 and ~26,265. Central bank policy remains focused on careful liquidity management, with no extraordinary revaluation events confirmed."
+    }
+}
