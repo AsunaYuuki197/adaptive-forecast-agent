@@ -1,0 +1,80 @@
+{
+    "ticker": "VND=X",
+    "metrics_holdout_initial": {
+        "MAE": 98.84593963623047,
+        "RMSE": 132.7880271570069,
+        "MAPE": 0.0038262647576630116
+    },
+    "metrics_holdout_final": {
+        "MAE": 98.84593963623047,
+        "RMSE": 132.7880271570069,
+        "MAPE": 0.0038262647576630116
+    },
+    "agent_evaluation": {
+        "evaluate": "The forecast is highly realistic and aligns with current market levels (~26,000).",
+        "diagnose": "The model shows excellent predictive accuracy with a very low MAPE (0.38%) and no evidence of significant overfitting or extreme sensitivity to outliers.",
+        "contextualize": "The VND is currently under pressure from strong economic growth and inflation, but is heavily managed by the State Bank of Vietnam, explaining the model's relatively narrow forecast range.",
+        "recommend": "trusted",
+        "anomaly_detected": false
+    },
+    "model_adjustments": {
+        "n_estimators": 100,
+        "max_depth": 3,
+        "learning_rate": 0.1,
+        "window_size": 7,
+        "forecast_horizon": 7
+    },
+    "7_day_forecast": {
+        "point": [
+            26138.359375,
+            26249.439453125,
+            26051.767578125,
+            26037.884765625,
+            26006.876953125,
+            25947.365234375,
+            25939.935546875
+        ],
+        "80_ci_lower": [
+            26093.966796875,
+            26160.57421875,
+            26043.75,
+            25999.28515625,
+            25963.66015625,
+            25903.521484375,
+            25886.3984375
+        ],
+        "80_ci_upper": [
+            26175.86328125,
+            26287.96484375,
+            26123.373046875,
+            26080.2265625,
+            26079.66015625,
+            26031.353515625,
+            26027.779296875
+        ],
+        "95_ci_lower": [
+            25897.716796875,
+            25916.24609375,
+            25855.7890625,
+            25845.322265625,
+            25826.7890625,
+            25806.205078125,
+            25805.451171875
+        ],
+        "95_ci_upper": [
+            26263.501953125,
+            26320.02734375,
+            26226.873046875,
+            26205.474609375,
+            26197.791015625,
+            26188.771484375,
+            26188.771484375
+        ]
+    },
+    "proof_of_search": {
+        "queries_executed": [
+            "VND=X exchange rate trend December 2026 macroeconomic news Vietnam dong"
+        ],
+        "key_findings": "As of early December 2026, the VND/USD exchange rate is trading near 26,000. Macroeconomic conditions show strong GDP growth (forecasted at 9%) driven by AI-related electronics exports, but this has led to currency pressure, inflation (5.1% in October), and banking liquidity strain. The State Bank of Vietnam (SBV) maintains a managed float framework."
+    }
+}
