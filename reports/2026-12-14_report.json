@@ -1,0 +1,78 @@
+{
+    "ticker": "VND=X",
+    "metrics_holdout_initial": {
+        "MAE": 89.50202941894531,
+        "RMSE": 121.9124942325437,
+        "MAPE": 0.00345888314768672
+    },
+    "metrics_holdout_final": {
+        "MAE": 89.50202941894531,
+        "RMSE": 121.9124942325437,
+        "MAPE": 0.00345888314768672
+    },
+    "agent_evaluation": {
+        "evaluate": "The forecast provides a realistic, stable trajectory aligned with recent market spot rates near 26,100.",
+        "diagnose": "The model shows strong metrics (MAPE 0.35%), though the extremely low MAPE may warrant caution against potential overfitting. No signs of pathological behavior (e.g., divergence) detected.",
+        "contextualize": "Current USD/VND rates are hovering around 26,100 with technical indicators favoring further USD strength. The model accurately anchors its predictions in this current market reality.",
+        "recommend": "trusted",
+        "anomaly_detected": false
+    },
+    "model_adjustments": {
+        "n_estimators": 120,
+        "max_depth": 3,
+        "learning_rate": 0.08
+    },
+    "7_day_forecast": {
+        "point": [
+            26233.443359375,
+            26063.541015625,
+            26034.35546875,
+            26005.0546875,
+            25950.296875,
+            25941.560546875,
+            26061.138671875
+        ],
+        "80_ci_lower": [
+            26161.509765625,
+            26029.376953125,
+            25998.740234375,
+            25965.55859375,
+            25902.041015625,
+            25886.60546875,
+            26043.294921875
+        ],
+        "80_ci_upper": [
+            26271.38671875,
+            26098.8671875,
+            26077.982421875,
+            26073.056640625,
+            26020.69921875,
+            26025.181640625,
+            26093.119140625
+        ],
+        "95_ci_lower": [
+            25889.318359375,
+            25834.8359375,
+            25812.2265625,
+            25804.390625,
+            25785.22265625,
+            25785.22265625,
+            25837.677734375
+        ],
+        "95_ci_upper": [
+            26316.220703125,
+            26222.373046875,
+            26212.51171875,
+            26203.0078125,
+            26176.12109375,
+            26181.583984375,
+            26222.373046875
+        ]
+    },
+    "proof_of_search": {
+        "queries_executed": [
+            "VND=X USD/VND exchange rate trend December 2026 current status news"
+        ],
+        "key_findings": "The USD/VND exchange rate (VND=X) is currently trading in the range of 26,080 - 26,100. Market sentiment is cited as 'Strong Sell' for VND against USD, with reports highlighting a continued upward trend for the USD despite some cooling macroeconomic data. The forecast model's 7-day predicted range (25,941 - 26,233) is highly consistent with recent observed spot rates around 26,100."
+    }
+}
