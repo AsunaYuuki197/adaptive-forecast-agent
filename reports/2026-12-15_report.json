@@ -1,0 +1,78 @@
+{
+    "ticker": "VND=X",
+    "metrics_holdout_initial": {
+        "MAE": 79.6616439819336,
+        "RMSE": 109.7896248228857,
+        "MAPE": 0.0030704436358064413
+    },
+    "metrics_holdout_final": {
+        "MAE": 79.6616439819336,
+        "RMSE": 109.7896248228857,
+        "MAPE": 0.0030704436358064413
+    },
+    "agent_evaluation": {
+        "evaluate": "The forecast is numerically reasonable, capturing a consolidation phase in a high-volatility environment.",
+        "diagnose": "High MAPE indicates strong fit, but the RMSE/MAE gap suggests sensitivity to volatility spikes.",
+        "contextualize": "Recent market data confirms USD is near 21-month highs; SBV interventions are actively suppressing volatility.",
+        "recommend": "trusted",
+        "anomaly_detected": false
+    },
+    "model_adjustments": {
+        "n_estimators": 120,
+        "max_depth": 4,
+        "learning_rate": 0.08
+    },
+    "7_day_forecast": {
+        "point": [
+            26050.00390625,
+            26031.599609375,
+            25986.58203125,
+            25946.482421875,
+            25948.04296875,
+            26048.564453125,
+            26018.515625
+        ],
+        "80_ci_lower": [
+            26030.611328125,
+            25986.068359375,
+            25964.658203125,
+            25904.107421875,
+            25894.537109375,
+            26030.611328125,
+            25988.056640625
+        ],
+        "80_ci_upper": [
+            26095.591796875,
+            26056.154296875,
+            26036.490234375,
+            26010.322265625,
+            26015.939453125,
+            26084.81640625,
+            26045.640625
+        ],
+        "95_ci_lower": [
+            25795.28515625,
+            25772.138671875,
+            25767.2734375,
+            25755.845703125,
+            25755.845703125,
+            25795.28515625,
+            25772.138671875
+        ],
+        "95_ci_upper": [
+            26222.380859375,
+            26214.826171875,
+            26188.228515625,
+            26172.58203125,
+            26172.58203125,
+            26222.380859375,
+            26197.13671875
+        ]
+    },
+    "proof_of_search": {
+        "queries_executed": [
+            "VND=X USD/VND exchange rate trend December 2026 news macroeconomic context"
+        ],
+        "key_findings": "As of Dec 15, 2026, the USD/VND exchange rate is trading near 21-month highs. The State Bank of Vietnam (SBV) is actively managing liquidity (e.g., $2B FX swaps) and adjusting reference rates to maintain stability amidst high inflation concerns and strong GDP growth forecasts. Recent commercial bank quotes for selling USD have softened slightly (around 26,180-26,190 VND) compared to recent volatility."
+    }
+}
