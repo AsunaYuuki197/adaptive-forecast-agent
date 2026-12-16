@@ -1,0 +1,80 @@
+{
+    "ticker": "VND=X",
+    "metrics_holdout_initial": {
+        "MAE": 75.87249755859375,
+        "RMSE": 106.41568423668807,
+        "MAPE": 0.002920516999438405
+    },
+    "metrics_holdout_final": {
+        "MAE": 75.87249755859375,
+        "RMSE": 106.41568423668807,
+        "MAPE": 0.002920516999438405
+    },
+    "agent_evaluation": {
+        "evaluate": "Forecast is reasonable and consistent with current upward momentum in the USD/VND pair.",
+        "diagnose": "High precision indicated by MAPE of 0.0029; RMSE/MAE ratio indicates healthy sensitivity without undue outlier distortion.",
+        "contextualize": "Upward pressure on USD/VND is supported by central bank reference rates and shifting global interest rate expectations.",
+        "recommend": "trusted",
+        "anomaly_detected": false
+    },
+    "model_adjustments": {
+        "n_estimators": 100,
+        "max_depth": 3,
+        "learning_rate": 0.1,
+        "window_size": 7,
+        "forecast_horizon": 7
+    },
+    "7_day_forecast": {
+        "point": [
+            26035.7734375,
+            25988.037109375,
+            25947.333984375,
+            25940.9375,
+            26049.927734375,
+            26019.30859375,
+            26019.66015625
+        ],
+        "80_ci_lower": [
+            25987.30859375,
+            25963.177734375,
+            25901.65625,
+            25892.529296875,
+            26029.125,
+            25987.955078125,
+            25987.30859375
+        ],
+        "80_ci_upper": [
+            26056.970703125,
+            26037.65625,
+            26011.966796875,
+            26016.197265625,
+            26094.66796875,
+            26044.2734375,
+            26044.2734375
+        ],
+        "95_ci_lower": [
+            25742.16796875,
+            25731.57421875,
+            25730.380859375,
+            25730.380859375,
+            25775.388671875,
+            25742.16796875,
+            25742.16796875
+        ],
+        "95_ci_upper": [
+            26215.630859375,
+            26189.341796875,
+            26169.34375,
+            26171.529296875,
+            26222.634765625,
+            26198.517578125,
+            26198.517578125
+        ]
+    },
+    "proof_of_search": {
+        "queries_executed": [
+            "USD/VND exchange rate trend December 2026 macroeconomic news"
+        ],
+        "key_findings": "On December 16, 2026, the State Bank of Vietnam set the daily reference rate at 25,707 VND/USD, continuing an upward trend. The market is adjusting to Fed interest rate expectations and assessing resilience in Vietnam's economy, which recently saw its 2026 GDP growth forecast lifted to 9% by the ADB."
+    }
+}
