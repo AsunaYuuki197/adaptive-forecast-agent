@@ -1,0 +1,78 @@
+{
+    "ticker": "VND=X",
+    "metrics_holdout_initial": {
+        "MAE": 80.72929382324219,
+        "RMSE": 110.15046084078587,
+        "MAPE": 0.0031068858224898577
+    },
+    "metrics_holdout_final": {
+        "MAE": 79.97827911376953,
+        "RMSE": 108.4355097079596,
+        "MAPE": 0.003076330991461873
+    },
+    "agent_evaluation": {
+        "evaluate": "Model suggests a stable/slightly rising trend, which aligns with market direction but underestimates absolute price levels.",
+        "diagnose": "High historical accuracy (MAPE 0.31%) suggests strong fit, but potential underestimation of recent macro-driven volatility.",
+        "contextualize": "Recent market pressure is driven by year-end seasonal demand for USD and import payments, which is keeping the spot rate higher than the model's prediction.",
+        "recommend": "adjusted",
+        "anomaly_detected": false
+    },
+    "model_adjustments": {
+        "n_estimators": 250,
+        "max_depth": 6,
+        "learning_rate": 0.05
+    },
+    "7_day_forecast": {
+        "point": [
+            25953.560546875,
+            25956.794921875,
+            26082.3046875,
+            26004.259765625,
+            26001.1015625,
+            26093.931640625,
+            26016.166015625
+        ],
+        "80_ci_lower": [
+            25918.580078125,
+            25888.60546875,
+            26036.345703125,
+            25991.580078125,
+            25990.48046875,
+            26006.486328125,
+            26005.3046875
+        ],
+        "80_ci_upper": [
+            25993.42578125,
+            25998.068359375,
+            26096.357421875,
+            26031.4140625,
+            26031.216796875,
+            26081.048828125,
+            26068.693359375
+        ],
+        "95_ci_lower": [
+            25757.25,
+            25757.25,
+            25805.44140625,
+            25769.341796875,
+            25769.341796875,
+            25778.8515625,
+            25778.8515625
+        ],
+        "95_ci_upper": [
+            26144.25390625,
+            26147.64453125,
+            26194.048828125,
+            26178.15625,
+            26178.15625,
+            26210.615234375,
+            26193.77734375
+        ]
+    },
+    "proof_of_search": {
+        "queries_executed": [
+            "USD/VND exchange rate trend December 2026 current news macroeconomic factors"
+        ],
+        "key_findings": "The USD/VND exchange rate is under pressure due to seasonal year-end demand for USD for imports and international payments. As of mid-December 2026, the State Bank of Vietnam has been adjusting reference rates to manage volatility, with commercial bank selling rates trending around 26,200\u201326,250 VND/USD. The market is influenced by liquidity management and year-end business funding needs."
+    }
+}
