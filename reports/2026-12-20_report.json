@@ -1,0 +1,80 @@
+{
+    "ticker": "VND=X",
+    "metrics_holdout_initial": {
+        "MAE": 82.48664093017578,
+        "RMSE": 109.44042239815917,
+        "MAPE": 0.0031737100798636675
+    },
+    "metrics_holdout_final": {
+        "MAE": 82.48664093017578,
+        "RMSE": 109.44042239815917,
+        "MAPE": 0.0031737100798636675
+    },
+    "agent_evaluation": {
+        "evaluate": "The forecast is logical, projecting a slight stabilization/correction in the USD/VND rate consistent with seasonal trends.",
+        "diagnose": "High predictive accuracy (MAPE 0.32%); no signs of significant overfitting or instability in the holdout metrics.",
+        "contextualize": "Forecast trajectory reflects the expected year-end easing of USD demand due to Tet-related remittance inflows and central bank monitoring.",
+        "recommend": "trusted",
+        "anomaly_detected": false
+    },
+    "model_adjustments": {
+        "n_estimators": 100,
+        "max_depth": 3,
+        "learning_rate": 0.1,
+        "window_size": 7,
+        "forecast_horizon": 7
+    },
+    "7_day_forecast": {
+        "point": [
+            25957.154296875,
+            26067.154296875,
+            26015.087890625,
+            26023.072265625,
+            26034.85546875,
+            26051.396484375,
+            26012.640625
+        ],
+        "80_ci_lower": [
+            25902.412109375,
+            26020.30859375,
+            25980.2890625,
+            25979.220703125,
+            25993.96484375,
+            26024.404296875,
+            25979.220703125
+        ],
+        "80_ci_upper": [
+            26014.68359375,
+            26117.16015625,
+            26044.33984375,
+            26050.3203125,
+            26083.197265625,
+            26153.158203125,
+            26044.33984375
+        ],
+        "95_ci_lower": [
+            25727.427734375,
+            25776.76953125,
+            25739.048828125,
+            25739.048828125,
+            25750.95703125,
+            25777.7265625,
+            25739.048828125
+        ],
+        "95_ci_upper": [
+            26171.1796875,
+            26228.29296875,
+            26199.279296875,
+            26199.279296875,
+            26215.6484375,
+            26242.90234375,
+            26199.279296875
+        ]
+    },
+    "proof_of_search": {
+        "queries_executed": [
+            "VND=X USD/VND exchange rate news December 2026"
+        ],
+        "key_findings": "As of Dec 18, 2026, the USD/VND reference rate is at a record high (~25,725), driven by global USD strength. However, commercial bank rates have shown signs of easing due to anticipated year-end (Tet) remittance inflows and exporter USD supply. The market is currently volatile with central bank intervention via the reference rate."
+    }
+}
