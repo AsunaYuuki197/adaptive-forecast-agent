@@ -1,0 +1,80 @@
+{
+    "ticker": "VND=X",
+    "metrics_holdout_initial": {
+        "MAE": 82.41656494140625,
+        "RMSE": 108.97498727489028,
+        "MAPE": 0.0031715361401438713
+    },
+    "metrics_holdout_final": {
+        "MAE": 82.41656494140625,
+        "RMSE": 108.97498727489028,
+        "MAPE": 0.0031715361401438713
+    },
+    "agent_evaluation": {
+        "evaluate": "The forecast is overly conservative and fails to reflect the current market breakout where USD/VND is trading significantly higher than the 26,000 level.",
+        "diagnose": "The model displays signs of extreme underfitting/lag, likely due to high reliance on historical means rather than current volatility, evidenced by a very low MAPE but high RMSE.",
+        "contextualize": "External market data indicates USD/VND is facing upward pressure due to macroeconomic factors, which the current model completely ignores.",
+        "recommend": "retrain",
+        "anomaly_detected": true
+    },
+    "model_adjustments": {
+        "n_estimators": 300,
+        "max_depth": 7,
+        "learning_rate": 0.05,
+        "window_size": 14,
+        "forecast_horizon": 7
+    },
+    "7_day_forecast": {
+        "point": [
+            25962.482421875,
+            26065.279296875,
+            26011.388671875,
+            26016.431640625,
+            26016.416015625,
+            26038.654296875,
+            26016.734375
+        ],
+        "80_ci_lower": [
+            25902.046875,
+            26018.634765625,
+            25979.517578125,
+            25978.81640625,
+            25993.322265625,
+            26022.64453125,
+            25978.81640625
+        ],
+        "80_ci_upper": [
+            26014.576171875,
+            26115.951171875,
+            26044.970703125,
+            26052.326171875,
+            26083.86328125,
+            26157.10546875,
+            26044.970703125
+        ],
+        "95_ci_lower": [
+            25725.98828125,
+            25777.162109375,
+            25735.130859375,
+            25735.130859375,
+            25751.37109375,
+            25778.12890625,
+            25735.130859375
+        ],
+        "95_ci_upper": [
+            26171.58984375,
+            26228.076171875,
+            26199.71875,
+            26199.71875,
+            26216.09375,
+            26242.92578125,
+            26199.71875
+        ]
+    },
+    "proof_of_search": {
+        "queries_executed": [
+            "VND=X USD/VND exchange rate news December 2026"
+        ],
+        "key_findings": "The USD/VND market is experiencing significant volatility and upward pressure, with the reference rate reaching new highs. Reports indicate USD/VND at commercial banks around 26,200, while Google Finance shows a much higher rate of 27,901 as of late Dec 2026. The model forecast (approx 26,000) significantly lags behind market-quoted rates found in real-time data."
+    }
+}
