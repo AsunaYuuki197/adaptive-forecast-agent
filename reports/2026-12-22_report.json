@@ -1,0 +1,78 @@
+{
+    "ticker": "VND=X",
+    "metrics_holdout_initial": {
+        "MAE": 81.43234252929688,
+        "RMSE": 108.24497498440748,
+        "MAPE": 0.0031305511947721243
+    },
+    "metrics_holdout_final": {
+        "MAE": 86.201171875,
+        "RMSE": 115.4160908341532,
+        "MAPE": 0.003312933025881648
+    },
+    "agent_evaluation": {
+        "evaluate": "Forecast is numerically reasonable but potentially biased toward the lower bound of current spot volatility.",
+        "diagnose": "High predictive accuracy (MAPE 0.31%) but RMSE vs MAE gap suggests sensitivity to volatility spikes; signs of smoothing out market noise.",
+        "contextualize": "Model is likely trained on official reference rates; fails to fully capture the 26,200+ volatility observed in commercial markets due to end-of-year corporate demand.",
+        "recommend": "adjusted",
+        "anomaly_detected": false
+    },
+    "model_adjustments": {
+        "n_estimators": 250,
+        "max_depth": 6,
+        "learning_rate": 0.05
+    },
+    "7_day_forecast": {
+        "point": [
+            26066.4453125,
+            26066.375,
+            26050.1328125,
+            26015.09375,
+            25995.349609375,
+            25944.5390625,
+            25950.685546875
+        ],
+        "80_ci_lower": [
+            26088.8828125,
+            26144.212890625,
+            26030.923828125,
+            25987.712890625,
+            25968.720703125,
+            25925.189453125,
+            25904.662109375
+        ],
+        "80_ci_upper": [
+            26121.9453125,
+            26178.48046875,
+            26115.830078125,
+            26028.4453125,
+            26017.943359375,
+            25994.486328125,
+            26009.173828125
+        ],
+        "95_ci_lower": [
+            25828.283203125,
+            25828.283203125,
+            25811.103515625,
+            25768.970703125,
+            25757.6875,
+            25755.650390625,
+            25758.181640625
+        ],
+        "95_ci_upper": [
+            26213.220703125,
+            26245.0234375,
+            26199.4765625,
+            26179.26953125,
+            26169.58984375,
+            26151.38671875,
+            26152.51953125
+        ]
+    },
+    "proof_of_search": {
+        "queries_executed": [
+            "USD/VND exchange rate trend December 2026 and recent economic news Vietnam"
+        ],
+        "key_findings": "The USD/VND exchange rate has seen significant volatility in December 2026, hitting a peak in early December before experiencing a correction. As of mid-December, the central bank set record high reference rates, while commercial bank rates fluctuated around 26,200-26,300. Market pressure remains due to end-of-year import demand and monetary policy, balanced against seasonal remittance inflows and strong economic growth indicators. The model's predicted range of ~26,000-26,068 aligns with current market levels, though it may be underestimating potential volatility from the year-end fiscal and trade requirements."
+    }
+}
