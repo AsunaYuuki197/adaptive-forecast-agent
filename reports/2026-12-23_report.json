@@ -1,0 +1,80 @@
+{
+    "ticker": "VND=X",
+    "metrics_holdout_initial": {
+        "MAE": 82.23187255859375,
+        "RMSE": 109.02573252018306,
+        "MAPE": 0.003160127205774188
+    },
+    "metrics_holdout_final": {
+        "MAE": 82.23187255859375,
+        "RMSE": 109.02573252018306,
+        "MAPE": 0.003160127205774188
+    },
+    "agent_evaluation": {
+        "evaluate": "The forecast is reasonable and reflects a consolidation near current market levels.",
+        "diagnose": "Low MAPE (0.32%) suggests high accuracy, but potential for overfitting; RMSE/MAE ratio is consistent, indicating stable model behavior without excessive sensitivity to outliers.",
+        "contextualize": "Forecast aligns with the market context of year-end seasonal pressure and central bank intervention efforts to stabilize the VND.",
+        "recommend": "trusted",
+        "anomaly_detected": false
+    },
+    "model_adjustments": {
+        "n_estimators": 100,
+        "max_depth": 3,
+        "learning_rate": 0.1,
+        "window_size": 7,
+        "forecast_horizon": 7
+    },
+    "7_day_forecast": {
+        "point": [
+            26012.931640625,
+            26047.85546875,
+            26045.212890625,
+            26043.23828125,
+            26014.291015625,
+            26038.103515625,
+            26042.412109375
+        ],
+        "80_ci_lower": [
+            25974.74609375,
+            25974.74609375,
+            25995.224609375,
+            26023.12109375,
+            25974.74609375,
+            26023.12109375,
+            26023.12109375
+        ],
+        "80_ci_upper": [
+            26047.572265625,
+            26066.064453125,
+            26087.724609375,
+            26130.494140625,
+            26047.572265625,
+            26148.48046875,
+            26107.64453125
+        ],
+        "95_ci_lower": [
+            25738.185546875,
+            25738.185546875,
+            25756.7890625,
+            25782.5703125,
+            25738.185546875,
+            25782.5703125,
+            25781.60546875
+        ],
+        "95_ci_upper": [
+            26198.603515625,
+            26205.0859375,
+            26223.921875,
+            26245.609375,
+            26198.603515625,
+            26246.830078125,
+            26217.439453125
+        ]
+    },
+    "proof_of_search": {
+        "queries_executed": [
+            "VND=X USD/VND exchange rate trend December 2026"
+        ],
+        "key_findings": "As of mid-December 2026, the USD/VND exchange rate has experienced volatility, with the central bank reference rate hitting a record high of 25,717 VND/USD on December 17, 2026. Commercial bank selling rates (e.g., Vietcombank) were around 26,270 VND/USD. Market pressures include seasonal year-end demand for USD for imports/debt settlement and ongoing monetary policy tightening in the US."
+    }
+}
