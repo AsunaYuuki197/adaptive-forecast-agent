@@ -1,0 +1,78 @@
+{
+    "ticker": "VND=X",
+    "metrics_holdout_initial": {
+        "MAE": 80.46890258789062,
+        "RMSE": 107.89095877030198,
+        "MAPE": 0.0030914321541786194
+    },
+    "metrics_holdout_final": {
+        "MAE": 89.0341796875,
+        "RMSE": 132.26365270974864,
+        "MAPE": 0.0034171424340456724
+    },
+    "agent_evaluation": {
+        "evaluate": "The forecast is too low compared to actual market rates observed as of late December 2026.",
+        "diagnose": "The model is likely overfitting historical data and failing to capture recent volatility/momentum, as evidenced by the high RMSE/MAE ratio.",
+        "contextualize": "Recent market news confirms upward pressure on USD/VND due to macro factors and year-end demand, which the current forecast trajectory ignores.",
+        "recommend": "adjusted",
+        "anomaly_detected": true
+    },
+    "model_adjustments": {
+        "n_estimators": 250,
+        "max_depth": 6,
+        "learning_rate": 0.03
+    },
+    "7_day_forecast": {
+        "point": [
+            26050.138671875,
+            26029.1640625,
+            25977.6015625,
+            25968.6796875,
+            25972.359375,
+            26067.587890625,
+            26016.849609375
+        ],
+        "80_ci_lower": [
+            25980.96875,
+            25938.48046875,
+            25923.759765625,
+            25884.1875,
+            25863.72265625,
+            25980.96875,
+            25939.1875
+        ],
+        "80_ci_upper": [
+            26141.8203125,
+            26069.2734375,
+            26060.716796875,
+            26043.609375,
+            26049.84765625,
+            26125.15234375,
+            26071.716796875
+        ],
+        "95_ci_lower": [
+            25751.25,
+            25714.03125,
+            25700.7578125,
+            25698.15234375,
+            25698.15234375,
+            25751.25,
+            25714.03125
+        ],
+        "95_ci_upper": [
+            26238.0078125,
+            26223.02734375,
+            26218.490234375,
+            26203.572265625,
+            26204.45703125,
+            26238.0078125,
+            26223.02734375
+        ]
+    },
+    "proof_of_search": {
+        "queries_executed": [
+            "VND=X USD/VND exchange rate trend December 2026 news"
+        ],
+        "key_findings": "The USD/VND exchange rate has been volatile in December 2026, influenced by year-end foreign currency demand and a strong US Dollar. As of December 22, 2026, the USD/VND rate was showing upward momentum, with commercial banks raising selling rates to around 26,230\u201326,320 VND. The State Bank of Vietnam (SBV) has been actively managing the reference rate, which recently hit record highs."
+    }
+}
