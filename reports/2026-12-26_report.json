@@ -1,0 +1,80 @@
+{
+    "ticker": "VND=X",
+    "metrics_holdout_initial": {
+        "MAE": 84.58343505859375,
+        "RMSE": 110.9419453334716,
+        "MAPE": 0.003250233130529523
+    },
+    "metrics_holdout_final": {
+        "MAE": 84.58343505859375,
+        "RMSE": 110.9419453334716,
+        "MAPE": 0.003250233130529523
+    },
+    "agent_evaluation": {
+        "evaluate": "Forecast values (25,990-26,048) are highly consistent with current market-based USD/VND exchange rates.",
+        "diagnose": "Model shows excellent performance (MAPE 0.33%) with no signs of overfitting. RMSE/MAE ratio indicates healthy responsiveness to volatility.",
+        "contextualize": "Forecast reflects actual market pressure on the VND against the USD, consistent with late-December 2026 economic environment.",
+        "recommend": "trusted",
+        "anomaly_detected": false
+    },
+    "model_adjustments": {
+        "n_estimators": 100,
+        "max_depth": 3,
+        "learning_rate": 0.1,
+        "window_size": 7,
+        "forecast_horizon": 7
+    },
+    "7_day_forecast": {
+        "point": [
+            26041.26171875,
+            26048.37109375,
+            26013.33203125,
+            26042.19921875,
+            26042.19921875,
+            26016.09765625,
+            25990.609375
+        ],
+        "80_ci_lower": [
+            25989.373046875,
+            26019.005859375,
+            25969.42578125,
+            26019.005859375,
+            26019.005859375,
+            25989.373046875,
+            25950.216796875
+        ],
+        "80_ci_upper": [
+            26081.689453125,
+            26127.71875,
+            26047.05859375,
+            26127.447265625,
+            26110.005859375,
+            26071.9375,
+            26032.69140625
+        ],
+        "95_ci_lower": [
+            25759.126953125,
+            25787.314453125,
+            25739.455078125,
+            25787.314453125,
+            25787.314453125,
+            25759.126953125,
+            25731.326171875
+        ],
+        "95_ci_upper": [
+            26219.548828125,
+            26240.71484375,
+            26202.77734375,
+            26240.71484375,
+            26218.814453125,
+            26218.814453125,
+            26191.302734375
+        ]
+    },
+    "proof_of_search": {
+        "queries_executed": [
+            "USD VND exchange rate news December 2026"
+        ],
+        "key_findings": "As of late December 2026, the State Bank of Vietnam reference exchange rate is fluctuating around 25,700\u201325,720 VND/USD. Market-based rates (USD/VND) are trading higher, closer to 26,000\u201326,100 VND range, consistent with the model's output. Recent news indicates the Vietnamese Dong has faced pressure against the US Dollar due to US interest rate expectations and capital outflow concerns, with the free market rate noted as high as 26,400 VND/USD."
+    }
+}
