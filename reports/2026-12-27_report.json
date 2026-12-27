@@ -1,0 +1,80 @@
+{
+    "ticker": "VND=X",
+    "metrics_holdout_initial": {
+        "MAE": 84.58343505859375,
+        "RMSE": 110.9419453334716,
+        "MAPE": 0.003250233130529523
+    },
+    "metrics_holdout_final": {
+        "MAE": 84.58343505859375,
+        "RMSE": 110.9419453334716,
+        "MAPE": 0.003250233130529523
+    },
+    "agent_evaluation": {
+        "evaluate": "The forecast is highly realistic and aligns with current market levels and the low-volatility nature of the managed VND/USD exchange rate.",
+        "diagnose": "Model shows excellent performance (MAPE < 1%). No signs of significant overfitting or instability detected.",
+        "contextualize": "Recent market conditions show USD/VND in the 26,000 range. The model's prediction is consistent with the current macroeconomic climate.",
+        "recommend": "trusted",
+        "anomaly_detected": false
+    },
+    "model_adjustments": {
+        "n_estimators": 100,
+        "max_depth": 3,
+        "learning_rate": 0.1,
+        "window_size": 7,
+        "forecast_horizon": 7
+    },
+    "7_day_forecast": {
+        "point": [
+            26041.26171875,
+            26048.37109375,
+            26013.33203125,
+            26042.19921875,
+            26042.19921875,
+            26016.09765625,
+            25990.609375
+        ],
+        "80_ci_lower": [
+            25989.373046875,
+            26019.005859375,
+            25969.42578125,
+            26019.005859375,
+            26019.005859375,
+            25989.373046875,
+            25950.216796875
+        ],
+        "80_ci_upper": [
+            26081.689453125,
+            26127.71875,
+            26047.05859375,
+            26127.447265625,
+            26110.005859375,
+            26071.9375,
+            26032.69140625
+        ],
+        "95_ci_lower": [
+            25759.126953125,
+            25787.314453125,
+            25739.455078125,
+            25787.314453125,
+            25787.314453125,
+            25759.126953125,
+            25731.326171875
+        ],
+        "95_ci_upper": [
+            26219.548828125,
+            26240.71484375,
+            26202.77734375,
+            26240.71484375,
+            26218.814453125,
+            26218.814453125,
+            26191.302734375
+        ]
+    },
+    "proof_of_search": {
+        "queries_executed": [
+            "VND=X USD/VND exchange rate news December 2026"
+        ],
+        "key_findings": "The USD/VND exchange rate has been hovering around the 26,000\u201326,100 range in late December 2026. The State Bank of Vietnam continues to manage the rate within a 5% trading band. Macroeconomic reports indicate downward pressure on the VND due to global capital flow shifts, which aligns with the model's prediction of a stable-to-slightly-high exchange rate."
+    }
+}
