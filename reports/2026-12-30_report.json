@@ -1,0 +1,80 @@
+{
+    "ticker": "VND=X",
+    "metrics_holdout_initial": {
+        "MAE": 73.0414047241211,
+        "RMSE": 107.77222979796326,
+        "MAPE": 0.0028018036391586065
+    },
+    "metrics_holdout_final": {
+        "MAE": 73.0414047241211,
+        "RMSE": 107.77222979796326,
+        "MAPE": 0.0028018036391586065
+    },
+    "agent_evaluation": {
+        "evaluate": "The forecast is well-aligned with current market levels (~25,900-26,000) and displays a plausible trajectory.",
+        "diagnose": "High accuracy model; low MAPE (0.28%) indicates strong generalization. RMSE/MAE ratio suggests acceptable handling of volatility.",
+        "contextualize": "Forecast captures the recent cooling trend in USD/VND driven by year-end seasonal inflows and SBV management.",
+        "recommend": "trusted",
+        "anomaly_detected": false
+    },
+    "model_adjustments": {
+        "n_estimators": 100,
+        "max_depth": 3,
+        "learning_rate": 0.1,
+        "window_size": 7,
+        "forecast_horizon": 7
+    },
+    "7_day_forecast": {
+        "point": [
+            26014.865234375,
+            26054.21875,
+            26050.494140625,
+            26015.693359375,
+            25978.740234375,
+            25965.525390625,
+            25969.001953125
+        ],
+        "80_ci_lower": [
+            25969.37109375,
+            26017.54296875,
+            26017.54296875,
+            25988.74609375,
+            25951.693359375,
+            25896.810546875,
+            25887.544921875
+        ],
+        "80_ci_upper": [
+            26046.96875,
+            26127.974609375,
+            26108.63671875,
+            26065.890625,
+            26033.142578125,
+            26014.265625,
+            26011.203125
+        ],
+        "95_ci_lower": [
+            25740.767578125,
+            25788.470703125,
+            25788.470703125,
+            25759.76171875,
+            25730.630859375,
+            25730.630859375,
+            25730.630859375
+        ],
+        "95_ci_upper": [
+            26203.380859375,
+            26237.296875,
+            26216.6484375,
+            26216.6484375,
+            26193.396484375,
+            26176.556640625,
+            26174.15625
+        ]
+    },
+    "proof_of_search": {
+        "queries_executed": [
+            "VND=X exchange rate news December 2026 Vietnamese Dong USD"
+        ],
+        "key_findings": "As of December 28, 2026, the interbank USD/VND rate was approximately 25,892. The State Bank of Vietnam (SBV) has been actively managing the exchange rate, recently setting the central reference rate around 25,701. Market analysts cite factors such as seasonal remittances, interest rate differentials, and year-end export conversion flows as supportive of the VND, leading to a slight cooling of the USD/VND rate late in December 2026."
+    }
+}
