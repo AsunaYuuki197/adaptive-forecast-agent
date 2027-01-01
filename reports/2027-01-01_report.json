@@ -1,0 +1,80 @@
+{
+    "ticker": "VND=X",
+    "metrics_holdout_initial": {
+        "MAE": 71.9476547241211,
+        "RMSE": 108.74782235607066,
+        "MAPE": 0.002759038470685482
+    },
+    "metrics_holdout_final": {
+        "MAE": 71.9476547241211,
+        "RMSE": 108.74782235607066,
+        "MAPE": 0.002759038470685482
+    },
+    "agent_evaluation": {
+        "evaluate": "The forecast is directionally reasonable, aligning with the expected seasonal stabilization of the VND/USD pair in early January.",
+        "diagnose": "The low MAPE suggests strong fit, but the higher RMSE indicates potential sensitivity to volatility spikes. No immediate signs of overfitting.",
+        "contextualize": "Seasonal influx of USD (remittances/year-end corporate needs) prior to the Tet holiday supports the model's projected slight decline in the USD/VND rate.",
+        "recommend": "trusted",
+        "anomaly_detected": false
+    },
+    "model_adjustments": {
+        "n_estimators": 100,
+        "max_depth": 3,
+        "learning_rate": 0.1,
+        "window_size": 7,
+        "forecast_horizon": 7
+    },
+    "7_day_forecast": {
+        "point": [
+            26058.822265625,
+            26059.439453125,
+            26018.416015625,
+            25983.044921875,
+            25964.501953125,
+            25964.912109375,
+            25970.013671875
+        ],
+        "80_ci_lower": [
+            26014.591796875,
+            26015.880859375,
+            25990.595703125,
+            25951.72265625,
+            25898.53515625,
+            25886.81640625,
+            25886.81640625
+        ],
+        "80_ci_upper": [
+            26125.0625,
+            26110.48828125,
+            26064.900390625,
+            26033.08203125,
+            26014.45703125,
+            26011.27734375,
+            26011.27734375
+        ],
+        "95_ci_lower": [
+            25789.82421875,
+            25789.82421875,
+            25761.068359375,
+            25731.693359375,
+            25729.68359375,
+            25729.68359375,
+            25729.68359375
+        ],
+        "95_ci_upper": [
+            26235.625,
+            26216.5,
+            26216.5,
+            26194.126953125,
+            26178.05078125,
+            26175.60546875,
+            26175.60546875
+        ]
+    },
+    "proof_of_search": {
+        "queries_executed": [
+            "USD/VND exchange rate forecast trends January 2027 market news"
+        ],
+        "key_findings": "As of early January 2027, the USD/VND exchange rate is facing pressure from a strong USD, with interbank rates and central bank settings hovering near 25,700-26,200. Analysts note a seasonal trend where the VND stabilizes or strengthens slightly before the Tet holiday due to increased remittances and corporate USD sales for year-end requirements. Major forecasts for 2027 suggest a potential range of 26,000 to 27,700 depending on Fed policy and trade balance dynamics."
+    }
+}
