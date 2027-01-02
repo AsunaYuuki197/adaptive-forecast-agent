@@ -1,0 +1,80 @@
+{
+    "ticker": "VND=X",
+    "metrics_holdout_initial": {
+        "MAE": 71.7211685180664,
+        "RMSE": 107.69318579011859,
+        "MAPE": 0.002750900574028492
+    },
+    "metrics_holdout_final": {
+        "MAE": 71.7211685180664,
+        "RMSE": 107.69318579011859,
+        "MAPE": 0.002750900574028492
+    },
+    "agent_evaluation": {
+        "evaluate": "The forecast is highly reasonable and aligns with current market consensus for January 2027 (26,000\u201326,400 range).",
+        "diagnose": "Strong performance with very low MAPE (0.28%). No signs of overfitting; RMSE/MAE ratio suggests good stability.",
+        "contextualize": "Forecast aligns with seasonal expectations for early Q1 2027, where VND is expected to remain stable despite global USD strength.",
+        "recommend": "trusted",
+        "anomaly_detected": false
+    },
+    "model_adjustments": {
+        "n_estimators": 100,
+        "max_depth": 3,
+        "learning_rate": 0.1,
+        "window_size": 7,
+        "forecast_horizon": 7
+    },
+    "7_day_forecast": {
+        "point": [
+            26062.255859375,
+            26062.087890625,
+            26019.0625,
+            25980.94921875,
+            25962.548828125,
+            25962.548828125,
+            25968.87109375
+        ],
+        "80_ci_lower": [
+            26013.9453125,
+            26014.794921875,
+            25990.169921875,
+            25951.267578125,
+            25897.595703125,
+            25888.9375,
+            25888.310546875
+        ],
+        "80_ci_upper": [
+            26129.13671875,
+            26111.939453125,
+            26065.439453125,
+            26033.236328125,
+            26014.314453125,
+            26011.126953125,
+            26011.126953125
+        ],
+        "95_ci_lower": [
+            25791.4609375,
+            25791.4609375,
+            25762.513671875,
+            25731.95703125,
+            25728.974609375,
+            25728.974609375,
+            25728.974609375
+        ],
+        "95_ci_upper": [
+            26235.564453125,
+            26216.267578125,
+            26216.267578125,
+            26194.576171875,
+            26177.873046875,
+            26175.4296875,
+            26175.4296875
+        ]
+    },
+    "proof_of_search": {
+        "queries_executed": [
+            "USD/VND exchange rate trend January 2027 news macroeconomic context"
+        ],
+        "key_findings": "As of early January 2027, the USD/VND exchange rate is under pressure from potential Fed rate hikes and interest rate differentials. Analysts at TCBS and others project a range of 26,000\u201326,400 VND/USD for Q1 2027. State Bank of Vietnam central rate is around 25,706 VND/USD, with commercial banks trading near 26,200 VND/USD. The consensus suggests short-term stability due to seasonal Lunar New Year remittances, but with a structural bias toward slight depreciation of the VND as 2027 progresses."
+    }
+}
